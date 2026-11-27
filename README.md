@@ -15,14 +15,15 @@ I enjoy working on practical engineering problems involving microcontrollers, se
 
 ### 🛠️ Technical Skills
 
-**Programming:** Python, C++, MATLAB, Verilog
+### 💻 Technologies & Tools
 
-**Embedded Systems:** ESP32, Arduino, Sensor Interfacing, IoT
-
-**Machine Learning:** Scikit-learn, Pandas, NumPy, Random Forest, Anomaly Detection
-
-**Tools:** MATLAB, Vivado, LTspice, VS Code, Git, GitHub
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-black?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-6A5ACD?style=for-the-badge)
 ### 🚀 Featured Projects
 
 - **MachineGuard:** AI-based predictive maintenance using machine learning and vibration analysis.
