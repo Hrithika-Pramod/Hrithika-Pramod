@@ -44,3 +44,10 @@ I enjoy working on practical engineering problems involving microcontrollers, se
 
 ---
 *Always learning, experimenting and building.*
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hrithika-Pramod&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hrithika-Pramod&layout=compact&theme=tokyonight)
